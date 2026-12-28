@@ -1,0 +1,1821 @@
+{
+  "project": "Halo",
+  "url": "https://github.com/sansi112/halo-studio-5462/releases/download/v1.0/",
+  "parts": [
+    {
+      "name": "Halo_Film.zip",
+      "bytes": 28223092,
+      "sha256": "3adf0a3cbb81e2692e89d35f78efebd5ad48e1f1fb2a952c6ac159f9229053a4"
+    },
+    {
+      "name": "Halo_Project.zip",
+      "bytes": 8002705,
+      "sha256": "3c010e5e6dcc2992e10f0e57a4af0080571222d8b474c32c06566661d23d2409"
+    },
+    {
+      "name": "Halo_Review.zip",
+      "bytes": 9502567,
+      "sha256": "2c1be8bf78e3b9cad9da114ce25fcea7e20b1640a842b27a695249c72c2d58c2"
+    },
+    {
+      "name": "Halo_SH01_0001-0002.zip",
+      "bytes": 16050184,
+      "sha256": "9fd41ce1e4eb869792ec647cace6f6f57d5f2ec1dc28a5a601d05e9a4a1b30ab"
+    },
+    {
+      "name": "Halo_SH01_0003-0004.zip",
+      "bytes": 16082634,
+      "sha256": "821ee9bfa4a78fc99f316a5f05356362a125e5c2a813c4155198adafe8e0ccce"
+    },
+    {
+      "name": "Halo_SH01_0005-0006.zip",
+      "bytes": 15974615,
+      "sha256": "18eaff0d8cce54ee3794963099d50c328b7261f6bef0f69fa40f8123a10fa571"
+    },
+    {
+      "name": "Halo_SH01_0007-0008.zip",
+      "bytes": 15843733,
+      "sha256": "6430d9f34fdc168a7b50cf6090539cdd7d64393a4201f9869b57745b4cfe6d8d"
+    },
+    {
+      "name": "Halo_SH01_0009-0010.zip",
+      "bytes": 15741565,
+      "sha256": "df7e757ded7888a141e36ce2aa3b2cf6a772eaa0b93ef575c3d8e74711979a3e"
+    },
+    {
+      "name": "Halo_SH01_0011-0012.zip",
+      "bytes": 15545363,
+      "sha256": "d6c3b672b59e465bb8e9b574e15b33183f553e24af37ad3be400df0f7db6e210"
+    },
+    {
+      "name": "Halo_SH01_0013-0014.zip",
+      "bytes": 15431749,
+      "sha256": "8d85048d28f30a9a0d4838ba15de459a782370cfa01d677100ae4292c403c116"
+    },
+    {
+      "name": "Halo_SH01_0015-0016.zip",
+      "bytes": 15129572,
+      "sha256": "9e52150288ace3ed5791b78b5ccd1196ab94c8345622955cd2d6ea7f048c6884"
+    },
+    {
+      "name": "Halo_SH01_0017-0018.zip",
+      "bytes": 15065158,
+      "sha256": "723c116c1a7ad2d380b1048580d49a402739ac97b670999b72a8184dd37b4b77"
+    },
+    {
+      "name": "Halo_SH01_0019-0020.zip",
+      "bytes": 14731412,
+      "sha256": "3cd917e44b3429b85b23351b2f1695a9368eb356c8796d27ca28b92b78ccc287"
+    },
+    {
+      "name": "Halo_SH01_0021-0022.zip",
+      "bytes": 14427410,
+      "sha256": "96c003d824e05e1c24d71610668d28f70d55b772fd66fc21151c7d6f6aa26c5c"
+    },
+    {
+      "name": "Halo_SH01_0023-0024.zip",
+      "bytes": 14286523,
+      "sha256": "c4ec8356957af888e6734688f7d74b69db5fd33529e5d5c2836241bb35fc19f3"
+    },
+    {
+      "name": "Halo_SH01_0025-0026.zip",
+      "bytes": 14141104,
+      "sha256": "1c8ab87dfbbcfb72a5a508cd09c7b0331d80a5dd5111638a15f1d9a1bbe992e4"
+    },
+    {
+      "name": "Halo_SH01_0027-0028.zip",
+      "bytes": 13978552,
+      "sha256": "bb9988f90f8972c536c1281b0b4f000c1a2bca382fcba3d48acde4dcb5171591"
+    },
+    {
+      "name": "Halo_SH01_0029-0030.zip",
+      "bytes": 13881931,
+      "sha256": "f4c41e85ae9c911b2283dfe86fbf3c5a779112699a30f3f9a4813052dd804622"
+    },
+    {
+      "name": "Halo_SH01_0031-0032.zip",
+      "bytes": 13752850,
+      "sha256": "5d1e2ba17be2757ca12664b9c5e99625e5fd9bf9baba95fbe1e52eddcdaefeec"
+    },
+    {
+      "name": "Halo_SH01_0033-0034.zip",
+      "bytes": 13662438,
+      "sha256": "28f73dd1a11af579a749a2be65a695164d274cea23611f4621f1d046ed06aef9"
+    },
+    {
+      "name": "Halo_SH01_0035-0036.zip",
+      "bytes": 13530968,
+      "sha256": "bc44b414dfcd123d9990a746f2d6d80e56ce6ba24fda874efe44a191bae59996"
+    },
+    {
+      "name": "Halo_SH01_0037-0038.zip",
+      "bytes": 13434997,
+      "sha256": "2e072eb088d66a90e445b3ca136e3670db898d9cc984a740dad8ed8a86142fcf"
+    },
+    {
+      "name": "Halo_SH01_0039-0040.zip",
+      "bytes": 13373305,
+      "sha256": "d8df20e3d98ac72abec9598d36121986078d3e1d481fd29c3c5d01b9ecf2c37f"
+    },
+    {
+      "name": "Halo_SH01_0041-0042.zip",
+      "bytes": 13282515,
+      "sha256": "85d00a77c54ea92ba86e995c6b63592a8ec6764c53ebbe02acf45acd1be4c961"
+    },
+    {
+      "name": "Halo_SH01_0043-0044.zip",
+      "bytes": 13220877,
+      "sha256": "56267110801a6479ca970b65e0ef07ac28dd84a861ddc0b23c76fc5375cc71de"
+    },
+    {
+      "name": "Halo_SH01_0045-0046.zip",
+      "bytes": 13202774,
+      "sha256": "b08db1f1de5eb02132b6fefb91f171fe828287c9fb130beae78c046f78304ca4"
+    },
+    {
+      "name": "Halo_SH01_0047-0048.zip",
+      "bytes": 13168301,
+      "sha256": "0dcc97db8d7ede82f573e35af90bf279d3bc8bd82c0f37e3cee34b8c5adeeaf6"
+    },
+    {
+      "name": "Halo_SH01_0049-0050.zip",
+      "bytes": 13116420,
+      "sha256": "4b57fcde7d646e3ee26d0e16ef25eb5979509e3948dbbbdc2f39f7235a4c135c"
+    },
+    {
+      "name": "Halo_SH01_0051-0052.zip",
+      "bytes": 13002220,
+      "sha256": "97eaa7a98f094013fcb97d5ad062c33e90246d39f2fe0fab2359621319fc507a"
+    },
+    {
+      "name": "Halo_SH01_0053-0054.zip",
+      "bytes": 12858619,
+      "sha256": "7da67bab5cea516c04716a7de58a4a69067983c6f68c87e975d43de022084d54"
+    },
+    {
+      "name": "Halo_SH01_0055-0056.zip",
+      "bytes": 12744718,
+      "sha256": "f7e59c64970e627211bb252546fd1bcfe6c42ecd2c54cf0d5a892cccc9ea933b"
+    },
+    {
+      "name": "Halo_SH01_0057-0058.zip",
+      "bytes": 12656263,
+      "sha256": "33d86e1b6e09fb2acdbc5c1858153492deeedeaa797b7a6de4b9564f54f93371"
+    },
+    {
+      "name": "Halo_SH01_0059-0060.zip",
+      "bytes": 12547665,
+      "sha256": "8552f5bb33983fa71de6807eb25914830e9fbe99fb780f4ae6b7ba01e2ca4537"
+    },
+    {
+      "name": "Halo_SH01_0061-0062.zip",
+      "bytes": 12459641,
+      "sha256": "e85926e9f96d4a6a469d0141a2b18283932df3ca125c2ea4c754d3338b8f0f20"
+    },
+    {
+      "name": "Halo_SH01_0063-0064.zip",
+      "bytes": 12420237,
+      "sha256": "a9bb36010b59874ab0965ff5b640c01eb4c67552cc7b96a2555eb9794dc74012"
+    },
+    {
+      "name": "Halo_SH01_0065-0066.zip",
+      "bytes": 12402936,
+      "sha256": "77a5a507f642d3f370e312d9e85a4b67ec4d5d02768eec04e0c135a923d5f9f2"
+    },
+    {
+      "name": "Halo_SH01_0067-0068.zip",
+      "bytes": 12366555,
+      "sha256": "c35aa452d544c3566e9c26f27e8a7fff496b9989f311a971a126c3aee7540c40"
+    },
+    {
+      "name": "Halo_SH01_0069-0070.zip",
+      "bytes": 12334349,
+      "sha256": "cf1ea11989e112b6060ae167d1e2a74162b815d6e9417dcca8cfef95080f4235"
+    },
+    {
+      "name": "Halo_SH01_0071-0072.zip",
+      "bytes": 12343658,
+      "sha256": "1b1850be53aef079439e09f40b7a0aa6b90266985b71fc39cd04fdac528e3d2a"
+    },
+    {
+      "name": "Halo_SH01_0073-0074.zip",
+      "bytes": 12255789,
+      "sha256": "1f1d5927976f805c819f7bc0dfab73c338abf3b7c8c791f7c3fc4dcab854f0e2"
+    },
+    {
+      "name": "Halo_SH01_0075-0076.zip",
+      "bytes": 12197944,
+      "sha256": "5610f65d2d9f35a673578a76a7ee1d8683c57e668dd91a6b3efdbf94be104977"
+    },
+    {
+      "name": "Halo_SH01_0077-0078.zip",
+      "bytes": 12128450,
+      "sha256": "f14a310d40b2797377d5bef694dcafcdbfc66c5a239f0d764999c5d41cb70177"
+    },
+    {
+      "name": "Halo_SH01_0079-0080.zip",
+      "bytes": 12089650,
+      "sha256": "d47b32a2c4ac592b239ea032857530d7745c04070844887d3edf83d0fb8d1274"
+    },
+    {
+      "name": "Halo_SH01_0081-0082.zip",
+      "bytes": 12047325,
+      "sha256": "b8a37403a82a93cd83f4b524ad8ca1e4627a3d7e6b531c3894343eae192466f4"
+    },
+    {
+      "name": "Halo_SH01_0083-0084.zip",
+      "bytes": 12072207,
+      "sha256": "455135c925150f2ca52d279ee7105e94a2e10274d11d1f10131de748f519d592"
+    },
+    {
+      "name": "Halo_SH01_0085-0086.zip",
+      "bytes": 12016876,
+      "sha256": "ffb1d2c4fd2a0ee081a9ecbcdf5f06008565d986eccfda362f6baaa77f6fc4f8"
+    },
+    {
+      "name": "Halo_SH01_0087-0088.zip",
+      "bytes": 12014658,
+      "sha256": "865d75e0fd0f03aa2ffd02c9758148269288a2b992f70b4d41bfa060f17cc6d0"
+    },
+    {
+      "name": "Halo_SH01_0089-0090.zip",
+      "bytes": 11961363,
+      "sha256": "c8ac09d22c5d8a362d396662678d15607a287ef818cbdb74d2361e49cf4f13bc"
+    },
+    {
+      "name": "Halo_SH01_0091-0092.zip",
+      "bytes": 11980060,
+      "sha256": "706b06d100567ee071497143ffc485a3be740b292fe40a96ad3399b3fa6b25ad"
+    },
+    {
+      "name": "Halo_SH01_0093-0094.zip",
+      "bytes": 11957214,
+      "sha256": "4b65fa853975e475a51227eee44da69422ff8be91cf11bc20922179f4dd0a1f8"
+    },
+    {
+      "name": "Halo_SH01_0095-0096.zip",
+      "bytes": 11863703,
+      "sha256": "ab89b097f55f7ad2ec594be8ab971f76310019491b96f18fa4898b9d2c73802d"
+    },
+    {
+      "name": "Halo_SH01_0097-0098.zip",
+      "bytes": 11849884,
+      "sha256": "209a429d465ecdb16fe74d062f6ac807f4d8907c0cad49f94bdf0615eb72586e"
+    },
+    {
+      "name": "Halo_SH01_0099-0100.zip",
+      "bytes": 11918847,
+      "sha256": "699818326b3bbe81c7dd852b8896df25a53e5aa1b5ae34c02c0b627f9ffe2161"
+    },
+    {
+      "name": "Halo_SH01_0101-0102.zip",
+      "bytes": 12032733,
+      "sha256": "89ff1bc20e76fed682a66885a05f60669bc4fb4302559d675354f5470feaefc0"
+    },
+    {
+      "name": "Halo_SH01_0103-0104.zip",
+      "bytes": 12028826,
+      "sha256": "17e9921353e315a13200bbac5000b51b245cd9fc7adc008f571a8b42690bffe2"
+    },
+    {
+      "name": "Halo_SH01_0105-0106.zip",
+      "bytes": 12076954,
+      "sha256": "0fdb271b29d79867641aa291f33225b07871c6508e0d27b8e3869d85b3fc1db1"
+    },
+    {
+      "name": "Halo_SH01_0107-0108.zip",
+      "bytes": 12082450,
+      "sha256": "c1c7c51d78286f553ddfb001824be7a296e70bf0a7021a232712991ea2a673ee"
+    },
+    {
+      "name": "Halo_SH01_0109-0110.zip",
+      "bytes": 12109878,
+      "sha256": "49205905ad310b54a374f6958bec06073e76de74d0a69de6204f1157531187fd"
+    },
+    {
+      "name": "Halo_SH01_0111-0112.zip",
+      "bytes": 12098772,
+      "sha256": "b9a6b7424e3121ae6712e89e69d24c21fcffe7d6c381f0015d66a87b40ee72b4"
+    },
+    {
+      "name": "Halo_SH01_0113-0114.zip",
+      "bytes": 12047049,
+      "sha256": "8b5a7771685699367b14b20b71aed5228e30eeeb7817b87da583f7e8a34e7d23"
+    },
+    {
+      "name": "Halo_SH01_0115-0116.zip",
+      "bytes": 12017813,
+      "sha256": "3fa20eade4c6c9e7f8814540bbea256694a7263318a7a27e3c9c833142d37480"
+    },
+    {
+      "name": "Halo_SH01_0117-0118.zip",
+      "bytes": 12015848,
+      "sha256": "11324911f7df52282e5db19c40dc9849b498d084d38c2c6bedb66dbcc3dc97ae"
+    },
+    {
+      "name": "Halo_SH01_0119-0120.zip",
+      "bytes": 12008803,
+      "sha256": "a04e31fec55c3488135925bde225fb4efda4c99ccc56053741f18a201368ef3b"
+    },
+    {
+      "name": "Halo_SH01_0121-0122.zip",
+      "bytes": 12007821,
+      "sha256": "cc838adb5c85733c8b43d573544d3285ccf54d4c73422e0cfe8322f03bfc94a8"
+    },
+    {
+      "name": "Halo_SH01_0123-0124.zip",
+      "bytes": 11986433,
+      "sha256": "ae626896671a5f8aa8917f376fbc71922b15bb5f010fced20c619ed2ee71c247"
+    },
+    {
+      "name": "Halo_SH01_0125-0126.zip",
+      "bytes": 11952330,
+      "sha256": "27fe2c3116b38dfde7218d1450aec8044f9043285535370d034b345858ccf322"
+    },
+    {
+      "name": "Halo_SH01_0127-0128.zip",
+      "bytes": 11951569,
+      "sha256": "5d5802aa30993a8b34c4a2a98d8afd32fe19d54267a10ab4dcb86b77f05e9ce8"
+    },
+    {
+      "name": "Halo_SH01_0129-0130.zip",
+      "bytes": 11955295,
+      "sha256": "0c74d1ee912afa6b857ae057141c966af0b8f7b3a437e6ab10b719017faa7c0f"
+    },
+    {
+      "name": "Halo_SH01_0131-0132.zip",
+      "bytes": 11949694,
+      "sha256": "8d094bf3cb011065e5ddd611b28028d8d364937ee6a3604fd91d89da8b7d0a61"
+    },
+    {
+      "name": "Halo_SH01_0133-0134.zip",
+      "bytes": 11955339,
+      "sha256": "0b95f8bdd9bda9084ff8560fb51c81c19a19febb0c26d2223b3329bedd76db2f"
+    },
+    {
+      "name": "Halo_SH01_0135-0136.zip",
+      "bytes": 11901292,
+      "sha256": "0f516b7a6538b1af7db90634780824ba0ef4479109f6f20da2f5328aaf0c7efb"
+    },
+    {
+      "name": "Halo_SH01_0137-0138.zip",
+      "bytes": 11914861,
+      "sha256": "7078c04f38b596a8ff61114eb3026930c8e93d3a0ed41bd09579ea5b9f407e97"
+    },
+    {
+      "name": "Halo_SH01_0139-0140.zip",
+      "bytes": 11877665,
+      "sha256": "c5f89ef31a0ca74c2df781a3a231ac557a15347b801f185ccf911ce5d83574a4"
+    },
+    {
+      "name": "Halo_SH01_0141-0142.zip",
+      "bytes": 11862642,
+      "sha256": "0c3dcaefdaca0fe823083d82ca6dc347afa2e1b1c582897f189c7d78de69c5ea"
+    },
+    {
+      "name": "Halo_SH01_0143-0144.zip",
+      "bytes": 11849167,
+      "sha256": "7e6aa5fede1f28aaf5610fe5e122a17ea36bd9be9189a428b21a394676e4ad1b"
+    },
+    {
+      "name": "Halo_SH01_0145-0146.zip",
+      "bytes": 11818983,
+      "sha256": "024a685af1f4c70f9146f6b69b11dfdd58aa927a77a76154711304de74e1067a"
+    },
+    {
+      "name": "Halo_SH01_0147-0148.zip",
+      "bytes": 11798247,
+      "sha256": "285f7853fc6bf407aeced2a9677cd11237a0120bd39c2ddaa5ad77b597b8f90b"
+    },
+    {
+      "name": "Halo_SH01_0149-0150.zip",
+      "bytes": 11742565,
+      "sha256": "a96881a6e93bafd081c218dfe3e9d9f369f433a5086a9e91005fc16a6c252575"
+    },
+    {
+      "name": "Halo_SH01_0151-0152.zip",
+      "bytes": 11714147,
+      "sha256": "9083370e3af66a8c41e1a246fa8429badeabf49b18d4188217216c3c8f81bbff"
+    },
+    {
+      "name": "Halo_SH01_0153-0154.zip",
+      "bytes": 11733755,
+      "sha256": "e7158950217671dd385c126ce024e417f8adf012f75752a635fcb760ea323a96"
+    },
+    {
+      "name": "Halo_SH01_0155-0156.zip",
+      "bytes": 11694665,
+      "sha256": "13b3ca1446d12ac3fbc505cef7d337e5292a3625d55411c5de050fbda8b74d60"
+    },
+    {
+      "name": "Halo_SH01_0157-0158.zip",
+      "bytes": 11690066,
+      "sha256": "2da3b5b52d8a1096ce27625360495137c2f217adb2843596bd810e6211ea7748"
+    },
+    {
+      "name": "Halo_SH01_0159-0160.zip",
+      "bytes": 11661242,
+      "sha256": "b4f367203b89558574314f24f53a3b9f224f9e5e9bb595a8c668c6571d378eea"
+    },
+    {
+      "name": "Halo_SH01_0161-0162.zip",
+      "bytes": 11645556,
+      "sha256": "5ba73ffc7b33140966f8b8674c1869260ef83ec527160df0601e2be0254d4a81"
+    },
+    {
+      "name": "Halo_SH01_0163-0164.zip",
+      "bytes": 11613008,
+      "sha256": "b36a462aaa95b986a5a87c31cedc81da0c40834fc619d61680ae2884fb66c49e"
+    },
+    {
+      "name": "Halo_SH01_0165-0166.zip",
+      "bytes": 11629806,
+      "sha256": "d9781b0d35889589bc77a2579dc396dfc4e01409f26d07434123719430945b35"
+    },
+    {
+      "name": "Halo_SH01_0167-0168.zip",
+      "bytes": 11629025,
+      "sha256": "77536b29a6eb2e38017151b26cc342b23bb8d7b2fd78b051a0df243d88a9b2b0"
+    },
+    {
+      "name": "Halo_SH01_0169-0170.zip",
+      "bytes": 11629476,
+      "sha256": "764b251719e1c61d6cf363b7eac8cdfd50318ea4cc4c7b7614ec0de0417c1b95"
+    },
+    {
+      "name": "Halo_SH01_0171-0172.zip",
+      "bytes": 11626592,
+      "sha256": "21267e9138b4283384d841acf1c3ace0564c1718200abfedbc9cbfc6d6afe29c"
+    },
+    {
+      "name": "Halo_SH01_0173-0174.zip",
+      "bytes": 11566184,
+      "sha256": "1e008ba7b3653416b3396be00c71cc73d83c055ae07ea0d80f81eb191e4060d7"
+    },
+    {
+      "name": "Halo_SH01_0175-0176.zip",
+      "bytes": 11556226,
+      "sha256": "2bfbf82317fda6a58647c588a4200706c860f77320a5f5c121483cb38241894b"
+    },
+    {
+      "name": "Halo_SH01_0177-0178.zip",
+      "bytes": 11507574,
+      "sha256": "313adf1b8be2001e81ede52290a32553ba205d8a07277cea4cab081436491bc7"
+    },
+    {
+      "name": "Halo_SH01_0179-0180.zip",
+      "bytes": 11500806,
+      "sha256": "6b8d9f9f8d7214948cefb3e0864a4549546084f7bb8d9711944636018eb149fa"
+    },
+    {
+      "name": "Halo_SH01_0181-0182.zip",
+      "bytes": 11474044,
+      "sha256": "509c6208a4abacf43ffce90aad5d950770e8c307b48a47675c16bc43681c2f98"
+    },
+    {
+      "name": "Halo_SH01_0183-0184.zip",
+      "bytes": 11436012,
+      "sha256": "754b151f467cff4deaae9fa32c64b08d79b781b019df914217eaf8edf6cdf57b"
+    },
+    {
+      "name": "Halo_SH01_0185-0186.zip",
+      "bytes": 11408939,
+      "sha256": "accf38a38c5dec4a8e7f0c61dbbdebaf5ceb2fc110f43173a3de8cc85d531396"
+    },
+    {
+      "name": "Halo_SH01_0187-0188.zip",
+      "bytes": 11370391,
+      "sha256": "280bd10db0b8eca2c7ea986156f7751cf6d1534baa7a07947013f72e14f6aabe"
+    },
+    {
+      "name": "Halo_SH01_0189-0190.zip",
+      "bytes": 11374828,
+      "sha256": "91a667fe990fc98e196c528fcd088009cd419623329d17297093bcccb5a1303e"
+    },
+    {
+      "name": "Halo_SH01_0191-0192.zip",
+      "bytes": 11348901,
+      "sha256": "ae4b419ce97c6201cc82104537b83e8ed55a39bf357e5a206504638cbc5843c0"
+    },
+    {
+      "name": "Halo_SH01_0193-0194.zip",
+      "bytes": 11309111,
+      "sha256": "d52c668ff7077779cbf082b5546a1b12763ad7a93d697f88c874caea25b1f446"
+    },
+    {
+      "name": "Halo_SH01_0195-0196.zip",
+      "bytes": 11313580,
+      "sha256": "6b63e0e8aa1b41d2293c80f2f5b1470ac8df773f414bfabf93bdd18a2184438c"
+    },
+    {
+      "name": "Halo_SH01_0197-0198.zip",
+      "bytes": 11294304,
+      "sha256": "fa98ff1cc18c35ba639f97fe879ab745ea06ba61ce7b9e11d3cd96ee559aae8d"
+    },
+    {
+      "name": "Halo_SH01_0199-0200.zip",
+      "bytes": 11282384,
+      "sha256": "a456e6abfb67820a183a3b2cf41a400118922f3689ca2cacdc170b32e2306bb1"
+    },
+    {
+      "name": "Halo_SH01_0201-0202.zip",
+      "bytes": 11248142,
+      "sha256": "1b7a58532289bef8098e3b73f9c914309ee1eb771be77ecb5903b25d94e864db"
+    },
+    {
+      "name": "Halo_SH01_0203-0204.zip",
+      "bytes": 11223925,
+      "sha256": "de280b849dcbb7022eb153496aa6a3aa5c9a28ce14341ebac4cf9fb1fca0c746"
+    },
+    {
+      "name": "Halo_SH01_0205-0206.zip",
+      "bytes": 11194855,
+      "sha256": "ddc4b5fd8e097c18282978716f52f949ad335361f9a1f7a588f6fa5212c90cb4"
+    },
+    {
+      "name": "Halo_SH01_0207-0208.zip",
+      "bytes": 11205008,
+      "sha256": "07587e2b42dd19f9a651a0d6ed4643cc69d884723d38fd7f5b10957958e8966f"
+    },
+    {
+      "name": "Halo_SH01_0209-0210.zip",
+      "bytes": 11191267,
+      "sha256": "f8303a142b5701cded95bfbcaf3445ca43a3b56398cc56ad2715712f80bbe408"
+    },
+    {
+      "name": "Halo_SH01_0211-0212.zip",
+      "bytes": 11216579,
+      "sha256": "8a2805909410526c7e71849ff77c86573e84510df7eb453fe26fc4765077c67b"
+    },
+    {
+      "name": "Halo_SH01_0213-0214.zip",
+      "bytes": 11182825,
+      "sha256": "8f0563d812a45375161d8ff6e08236edd8802f860da3560dbdde9902b4d93fb7"
+    },
+    {
+      "name": "Halo_SH01_0215-0216.zip",
+      "bytes": 11210237,
+      "sha256": "13ebd0c76fcbf69dd27eacdda6cead999f92fe7a5fc5ab8efc18f0d1b2d210f5"
+    },
+    {
+      "name": "Halo_SH01_0217-0218.zip",
+      "bytes": 11205617,
+      "sha256": "40eae0af7ab6617b44860c159746b6e11dd8298826013f851d79f14d7629c93a"
+    },
+    {
+      "name": "Halo_SH01_0219-0220.zip",
+      "bytes": 11191090,
+      "sha256": "7834dc47f045e37c638ea281348234a8ba453196254697ad559e8a814ebcc824"
+    },
+    {
+      "name": "Halo_SH01_0221-0222.zip",
+      "bytes": 11207892,
+      "sha256": "9661e7b7886d6c01c952629b92aa64878f238977333670e803f18c42ceab9f54"
+    },
+    {
+      "name": "Halo_SH01_0223-0224.zip",
+      "bytes": 11183214,
+      "sha256": "693b70569b48642ab2424b47810ffb9bc661914566b9c6b1ab29afd0b2bf7eaf"
+    },
+    {
+      "name": "Halo_SH01_0225-0226.zip",
+      "bytes": 11139328,
+      "sha256": "868a4d64d7c068f0f9e8ca4ba583aa03166a26c40364803fb18a7b8cea3ead3f"
+    },
+    {
+      "name": "Halo_SH01_0227-0228.zip",
+      "bytes": 11136071,
+      "sha256": "c560494b28e13eae006744fd3ac436fff370a2a60d6453d00e2a70583192a392"
+    },
+    {
+      "name": "Halo_SH01_0229-0230.zip",
+      "bytes": 11152659,
+      "sha256": "402d731c7c6fa9d3a5125557437be914ef73db9897594ba68862d613824c9e3a"
+    },
+    {
+      "name": "Halo_SH01_0231-0232.zip",
+      "bytes": 11156084,
+      "sha256": "2c8aecf87908df6f2d51466a24cb761d463b213082005d25788268a22a0ffda6"
+    },
+    {
+      "name": "Halo_SH01_0233-0234.zip",
+      "bytes": 11167229,
+      "sha256": "4f7db35df3c1def12b6704e000634c1afb354180a00f7ceb320e5ae515a6b7e4"
+    },
+    {
+      "name": "Halo_SH01_0235-0236.zip",
+      "bytes": 11145545,
+      "sha256": "a4e9706c247aa8657a7151cbfc35198fde614aa7a3eab5d1c1c2b24779723074"
+    },
+    {
+      "name": "Halo_SH01_0237-0238.zip",
+      "bytes": 11126299,
+      "sha256": "ec278dda17982808ecb522322476294c837811291d41b522de4cea298032c37d"
+    },
+    {
+      "name": "Halo_SH01_0239-0240.zip",
+      "bytes": 11143535,
+      "sha256": "3351742bd31b2f3bd3a511fe8889bf83d3b697973861d49e26b03848ddec5182"
+    },
+    {
+      "name": "Halo_SH02_0001-0002.zip",
+      "bytes": 13927717,
+      "sha256": "619429850fc4a491282bffa6c41024f2f2be59be0d0e5f9bba41ed9a0dfa7899"
+    },
+    {
+      "name": "Halo_SH02_0003-0004.zip",
+      "bytes": 13990031,
+      "sha256": "1a8ca9b60833427884e7391e5d9cff72ff2871a3c80837e93b8bc44d44dcc5f3"
+    },
+    {
+      "name": "Halo_SH02_0005-0006.zip",
+      "bytes": 13979671,
+      "sha256": "191e3144ceffac2880f067190f6f73271d9b8a6a5aaee63188cac7179e9d4d85"
+    },
+    {
+      "name": "Halo_SH02_0007-0008.zip",
+      "bytes": 13972155,
+      "sha256": "4d2e294812974e596e5268266713bcb9706ddba0d0cbb946573203294b034cfe"
+    },
+    {
+      "name": "Halo_SH02_0009-0010.zip",
+      "bytes": 13923422,
+      "sha256": "75629236c3ac88ee7370b775cf05091842b379ba00d2073858956aece34d8a42"
+    },
+    {
+      "name": "Halo_SH02_0011-0012.zip",
+      "bytes": 13864443,
+      "sha256": "af76d473d345ea647c14de3452300c50828d251d0c981fb6ecc367fadd5bdacf"
+    },
+    {
+      "name": "Halo_SH02_0013-0014.zip",
+      "bytes": 13836363,
+      "sha256": "399faecc4fc837414016f81b82b94eca839195ff40b3df593e0302eb76de58b7"
+    },
+    {
+      "name": "Halo_SH02_0015-0016.zip",
+      "bytes": 13791544,
+      "sha256": "0647a0b2ab44e283d25022c2194237c5663900bf78ddb8cde5225f1109035d3f"
+    },
+    {
+      "name": "Halo_SH02_0017-0018.zip",
+      "bytes": 13734311,
+      "sha256": "5a49c8d033b9c62cd36e2765b683f1a1fcdcb7763f86935808fb65f9989b0148"
+    },
+    {
+      "name": "Halo_SH02_0019-0020.zip",
+      "bytes": 13644428,
+      "sha256": "0d8881bc60af3752311aadf6d42d3d5ee93419c1802a20479c7f25c6f92d8750"
+    },
+    {
+      "name": "Halo_SH02_0021-0022.zip",
+      "bytes": 13613997,
+      "sha256": "97542c9866d1739c3f6cdc83dcb5547d2dde27dd4bc0745d4e7a5e90574716db"
+    },
+    {
+      "name": "Halo_SH02_0023-0024.zip",
+      "bytes": 13533245,
+      "sha256": "36966ce321ef9d1cbdb540f2ffd0cf3f64b4f580f429a7dba3dec8e4791d2d3a"
+    },
+    {
+      "name": "Halo_SH02_0025-0026.zip",
+      "bytes": 13380582,
+      "sha256": "9e13e4c57303aa66cef58d1dd40a13eb7217609bb39b1789f7791eacc7abec4e"
+    },
+    {
+      "name": "Halo_SH02_0027-0028.zip",
+      "bytes": 13228635,
+      "sha256": "d473ae7efe9510ef35934bc3ac2a36c19a529c0e3a8feba89157361d32ddb8ca"
+    },
+    {
+      "name": "Halo_SH02_0029-0030.zip",
+      "bytes": 13145601,
+      "sha256": "fbc4eb2c605092a8f22f9eb07bf594421b023f873e546a29966b5c9810e8ee12"
+    },
+    {
+      "name": "Halo_SH02_0031-0032.zip",
+      "bytes": 13046234,
+      "sha256": "acb7472b9db8591437e56037bc03c5f53e361f4e824aa23d4f0c1fb637d22cba"
+    },
+    {
+      "name": "Halo_SH02_0033-0034.zip",
+      "bytes": 12852170,
+      "sha256": "f666b0fa3abffd3b2045d5728ece9b7dc534a2dfd7a7694a2c98015b0dfdc970"
+    },
+    {
+      "name": "Halo_SH02_0035-0036.zip",
+      "bytes": 12819492,
+      "sha256": "759b95285d299b17cb146ff9e26a17f59c974c9722100446af25eacaa3a4ca30"
+    },
+    {
+      "name": "Halo_SH02_0037-0038.zip",
+      "bytes": 12747454,
+      "sha256": "190a52bc88a9b109488373b48fa2802c006e2081120d2aa2de8db0a4f367b998"
+    },
+    {
+      "name": "Halo_SH02_0039-0040.zip",
+      "bytes": 12639877,
+      "sha256": "77f3afe8b29bea066b4a422f95b471d9aaaf05f2512bd09595f45858f08a2657"
+    },
+    {
+      "name": "Halo_SH02_0041-0042.zip",
+      "bytes": 12469477,
+      "sha256": "151d12d283a519ca8bef6bd5868760c84d0966ab33b3b2e35d0338e5e042055a"
+    },
+    {
+      "name": "Halo_SH02_0043-0044.zip",
+      "bytes": 12330218,
+      "sha256": "8216ab94975ad5558667cca3133a5a2bfa8ae95d5040eedde8f587d9e700e616"
+    },
+    {
+      "name": "Halo_SH02_0045-0046.zip",
+      "bytes": 12221184,
+      "sha256": "aca1847013b4cb1efd146d4f9a19cd4f09abc6b8815030ab9e0c5e79ebc60a64"
+    },
+    {
+      "name": "Halo_SH02_0047-0048.zip",
+      "bytes": 12156051,
+      "sha256": "abeb2fc06ee76e05084a35bec03998fc7442f06afb66831c8fe866b4549e3324"
+    },
+    {
+      "name": "Halo_SH02_0049-0050.zip",
+      "bytes": 12141530,
+      "sha256": "2d9f71f664725addf6d0e9aed007d78a1f36996484bed5e9ab3a735ea55546c4"
+    },
+    {
+      "name": "Halo_SH02_0051-0052.zip",
+      "bytes": 12047530,
+      "sha256": "eb2a02104153d7b93a8f181d4d32d397528fba86a7edca944f3dfae27c754e9b"
+    },
+    {
+      "name": "Halo_SH02_0053-0054.zip",
+      "bytes": 12057012,
+      "sha256": "83e4a872145beab492baf92dace1e0367d705753bdb42ed2b0ecbb4d97d6828f"
+    },
+    {
+      "name": "Halo_SH02_0055-0056.zip",
+      "bytes": 12127354,
+      "sha256": "7d82a8baa973e122bd7a69d017ac1e0c072e22112c8b3749b1ebddf01ec46c46"
+    },
+    {
+      "name": "Halo_SH02_0057-0058.zip",
+      "bytes": 12122554,
+      "sha256": "401957a200cdfe0f5781781e2b1f4f118f60ed3cdb8700d77eff423382574f1e"
+    },
+    {
+      "name": "Halo_SH02_0059-0060.zip",
+      "bytes": 12120436,
+      "sha256": "a70ca9652beeb060b4303dce19d86fec30872443555546c057f68510467ddefa"
+    },
+    {
+      "name": "Halo_SH02_0061-0062.zip",
+      "bytes": 12197758,
+      "sha256": "4c3bf47cf2fb82f61335ffaa531674bf7155021a4b35b39667ad30647402fe94"
+    },
+    {
+      "name": "Halo_SH02_0063-0064.zip",
+      "bytes": 12267237,
+      "sha256": "a1536d3b628ec26d6e1bd373dbea560e98da1d57d3b94941a70385469f1e2426"
+    },
+    {
+      "name": "Halo_SH02_0065-0066.zip",
+      "bytes": 12300904,
+      "sha256": "c8ef4ed77a68ea2fa1175023806eee96e309dd8c7f8dcfea66c0392dc819b8ed"
+    },
+    {
+      "name": "Halo_SH02_0067-0068.zip",
+      "bytes": 12397935,
+      "sha256": "54cafcbf18c3d29b82949414e1d47a2e45219bf822cea1c0bb77772524336dcd"
+    },
+    {
+      "name": "Halo_SH02_0069-0070.zip",
+      "bytes": 12459148,
+      "sha256": "4f60d6b6bb15c653ea8de1163f585ce24b1ba4c0bad441f238bc1c54bcf06b55"
+    },
+    {
+      "name": "Halo_SH02_0071-0072.zip",
+      "bytes": 12460376,
+      "sha256": "d5cadbc149a41e771f18b77577c29863b94068139a3074755846fa968b149e4f"
+    },
+    {
+      "name": "Halo_SH02_0073-0074.zip",
+      "bytes": 12539203,
+      "sha256": "08e521ea7bee342c7637cc90ace15533263d1e6de4401cb7b83b071d24b2d556"
+    },
+    {
+      "name": "Halo_SH02_0075-0076.zip",
+      "bytes": 12536150,
+      "sha256": "c3cdf6130d6a38a97bb88ccbb534a76f9350129a12d18735f61aac671ff78f30"
+    },
+    {
+      "name": "Halo_SH02_0077-0078.zip",
+      "bytes": 12570218,
+      "sha256": "b0a21caa5f05562c6db9355927842bd2bc973004d4606c6bdb83c9826aa8637e"
+    },
+    {
+      "name": "Halo_SH02_0079-0080.zip",
+      "bytes": 12624352,
+      "sha256": "1fd8eb8c7d8106f7789f14f027fab5cf7d28857e291c3c33f445f4ab75dbb6f9"
+    },
+    {
+      "name": "Halo_SH02_0081-0082.zip",
+      "bytes": 12582765,
+      "sha256": "aa59bf473d8bfaa0ac47b00b5ac949c3e3db9e77497c41d7069883f0b9df9ea0"
+    },
+    {
+      "name": "Halo_SH02_0083-0084.zip",
+      "bytes": 12662427,
+      "sha256": "a4cc61f61690e8f1903fb0ff975c6ee95852cb6776a5f39aa147dba4755cf969"
+    },
+    {
+      "name": "Halo_SH02_0085-0086.zip",
+      "bytes": 12663777,
+      "sha256": "cf467b09064437a0aebad1230f9efa53f063027a5b1862a83bf12f6542ee7f62"
+    },
+    {
+      "name": "Halo_SH02_0087-0088.zip",
+      "bytes": 12619060,
+      "sha256": "b2236d6cf4e6dbb89981e99cf5a70a9ff70d8275d9efeb32baeaef0573b1e22a"
+    },
+    {
+      "name": "Halo_SH02_0089-0090.zip",
+      "bytes": 12620370,
+      "sha256": "8d61a35ced3505aba03d0339c74c56666e80b592f2f36f76a4b4c993474e7802"
+    },
+    {
+      "name": "Halo_SH02_0091-0092.zip",
+      "bytes": 12660614,
+      "sha256": "bf86c24507121e1bf157d62850e0f94d941363e5f0676f4fe223cfdcea1228db"
+    },
+    {
+      "name": "Halo_SH02_0093-0094.zip",
+      "bytes": 12591720,
+      "sha256": "cd879e34df496347bad6d06121c16987a05e3dfeb6abef98fa66831f3dec81d8"
+    },
+    {
+      "name": "Halo_SH02_0095-0096.zip",
+      "bytes": 12541624,
+      "sha256": "9d7a8a60372af4dcdda25b67e955d6d4448b26d600a64dbe54b7cc69bd6b9461"
+    },
+    {
+      "name": "Halo_SH02_0097-0098.zip",
+      "bytes": 12579284,
+      "sha256": "3eaaef6bca61cfe22cd9f282f52483e1416677dd853d4a7f06f2a8cdfefa4a5a"
+    },
+    {
+      "name": "Halo_SH02_0099-0100.zip",
+      "bytes": 12538344,
+      "sha256": "d557577d7ead00a4219e16efd340ca8ac83359e68f2f6eec9e88f55cb01d4e9a"
+    },
+    {
+      "name": "Halo_SH02_0101-0102.zip",
+      "bytes": 12493134,
+      "sha256": "f0555a86910c1d7504db664a266fd289ed55ea6ca74eff0e6c89c11f00014b5f"
+    },
+    {
+      "name": "Halo_SH02_0103-0104.zip",
+      "bytes": 12493349,
+      "sha256": "e679f41abd15599aa1e476858d8abe0e502953d352b14be315fd0fd686154383"
+    },
+    {
+      "name": "Halo_SH02_0105-0106.zip",
+      "bytes": 12480668,
+      "sha256": "6f253675e9486a4a94fdb7d5f6f3e58539384f2620c5578217b37e22a589d5a4"
+    },
+    {
+      "name": "Halo_SH02_0107-0108.zip",
+      "bytes": 12445244,
+      "sha256": "cfa2172198f4c896ce022c7a4fea051bc510114c3727bdde8acd306003bcfbc3"
+    },
+    {
+      "name": "Halo_SH02_0109-0110.zip",
+      "bytes": 12422972,
+      "sha256": "459ea34a710b7250967d1f2bf988977e5cba06b4ef5b62b69f27df5f83b20237"
+    },
+    {
+      "name": "Halo_SH02_0111-0112.zip",
+      "bytes": 12380602,
+      "sha256": "4e219bc5b8006ed7498b0ea1e1a4104cd882294c18402384276b177062b2f407"
+    },
+    {
+      "name": "Halo_SH02_0113-0114.zip",
+      "bytes": 12311286,
+      "sha256": "95783ec73a4760b0d5bb410bc332eca37f8ebc0859f4b9df2b1b5613dc7c8b7e"
+    },
+    {
+      "name": "Halo_SH02_0115-0116.zip",
+      "bytes": 12224459,
+      "sha256": "582009a89dc86f71a8b84358d311e9bbc27eb7a1e65b5d41a7850e8008781c57"
+    },
+    {
+      "name": "Halo_SH02_0117-0118.zip",
+      "bytes": 12168665,
+      "sha256": "6a483b6343721dfa86b7b710da1b89f6aeceae8618a5defb1d295876cbb30476"
+    },
+    {
+      "name": "Halo_SH02_0119-0120.zip",
+      "bytes": 12180375,
+      "sha256": "fbad1d66db51d61ed4530ea787a7be9acb3b92a2b44d49c9e0b412b5b22c5071"
+    },
+    {
+      "name": "Halo_SH02_0121-0122.zip",
+      "bytes": 12157457,
+      "sha256": "0799d20a8a2cc738803502ba1a807439b606707c027124d747e8fe6c5bb1c886"
+    },
+    {
+      "name": "Halo_SH02_0123-0124.zip",
+      "bytes": 12125232,
+      "sha256": "94301065a704e193b92cd0e1c5b1a2d4c87bb36eb5d516d4d3ec4976865e0bad"
+    },
+    {
+      "name": "Halo_SH02_0125-0126.zip",
+      "bytes": 12097284,
+      "sha256": "c8052a399ca90731717c2ab675fa130a3f39f49587c5bd0d6a24e7982da9cfc5"
+    },
+    {
+      "name": "Halo_SH02_0127-0128.zip",
+      "bytes": 12043017,
+      "sha256": "c4a8ba014af70f90d10ccbd3e4e0612194a0d37a4921f2822f5a64d32df468a9"
+    },
+    {
+      "name": "Halo_SH02_0129-0130.zip",
+      "bytes": 11993656,
+      "sha256": "2a260478405e5166f26cbb28d1066bbf965b80389131ee645a4f734341bd6757"
+    },
+    {
+      "name": "Halo_SH02_0131-0132.zip",
+      "bytes": 12001868,
+      "sha256": "deed91b5ad0d53cb7e3d7393133c743b6a17f72ac449e9906c84d3831fa85a51"
+    },
+    {
+      "name": "Halo_SH02_0133-0134.zip",
+      "bytes": 12015874,
+      "sha256": "bb6958bfaf86bba0bd0c280a92dd92a88e42876b589b6a25b7bc9d6becbb6b69"
+    },
+    {
+      "name": "Halo_SH02_0135-0136.zip",
+      "bytes": 12019166,
+      "sha256": "39118b4320837fd8cb8b9e0f470d94f4a85a24d9cb97d2f9ee3c03abe25d64b8"
+    },
+    {
+      "name": "Halo_SH02_0137-0138.zip",
+      "bytes": 12041659,
+      "sha256": "6bfa9edea60924151ed1324819865fb019f082044be8b2d0cdb1881f0a8d87a2"
+    },
+    {
+      "name": "Halo_SH02_0139-0140.zip",
+      "bytes": 12045956,
+      "sha256": "767124b6508fc25b70566d2ea94f7380f9198e227123aad904caafe571023b0c"
+    },
+    {
+      "name": "Halo_SH02_0141-0142.zip",
+      "bytes": 12037197,
+      "sha256": "a1c4f60e1fc6257ce07b6c3a3249a7447e80c54a4c5e40374edfb1a74c36794a"
+    },
+    {
+      "name": "Halo_SH02_0143-0144.zip",
+      "bytes": 12012639,
+      "sha256": "56f56f5f4037d6dae378c1b8cda9087731babf26047bb1f2b9ba66f238803546"
+    },
+    {
+      "name": "Halo_SH02_0145-0146.zip",
+      "bytes": 12041134,
+      "sha256": "68f9ca7ad30d2fa9b119ed89e970e0e4ec8c1d4e1a918b2bc57299de552e9a40"
+    },
+    {
+      "name": "Halo_SH02_0147-0148.zip",
+      "bytes": 12033646,
+      "sha256": "d671d7f8df60e7d081db6be7d5abbf63684b1b3a3b02bfa3b01a3c5508b5bae6"
+    },
+    {
+      "name": "Halo_SH02_0149-0150.zip",
+      "bytes": 12024368,
+      "sha256": "c908ecf90badb8a4c8db138582a80aa39ecb826c48a5a3ee9e9d06086189cdf6"
+    },
+    {
+      "name": "Halo_SH02_0151-0152.zip",
+      "bytes": 12054552,
+      "sha256": "5528013af16624a3ec94fe4be3f1a6e7efa22685b6ff19c0f6250525007b990b"
+    },
+    {
+      "name": "Halo_SH02_0153-0154.zip",
+      "bytes": 12029032,
+      "sha256": "11b51ed88ea06d830e8eb6626e485ca04662b8a1c530c4183cf3d76e66a57469"
+    },
+    {
+      "name": "Halo_SH02_0155-0156.zip",
+      "bytes": 12022331,
+      "sha256": "4221721c9c5c16d2f2361bd753036e10dc40aca0af4160b16ec569ad46051e79"
+    },
+    {
+      "name": "Halo_SH02_0157-0158.zip",
+      "bytes": 12042024,
+      "sha256": "24ec83afaa5665d8cfc2ec7ead117f2e64363f43b4d7777d1d55091868fa9627"
+    },
+    {
+      "name": "Halo_SH02_0159-0160.zip",
+      "bytes": 12044758,
+      "sha256": "52ea8cdd1f24cc2e04a8e4d25e293769f35d6cb6ff5c7a834f379548f8109a70"
+    },
+    {
+      "name": "Halo_SH02_0161-0162.zip",
+      "bytes": 12027809,
+      "sha256": "96429de0e9c0677f2bc73717977e12fe596f0b9f415b4d94739fa69009394b41"
+    },
+    {
+      "name": "Halo_SH02_0163-0164.zip",
+      "bytes": 12046681,
+      "sha256": "3bf6d85c5b52b21a0c6a5417b21dc1a88ba75d4e051a63af36ee4be17bbb4449"
+    },
+    {
+      "name": "Halo_SH02_0165-0166.zip",
+      "bytes": 12056149,
+      "sha256": "f2ab36e780d9f232177341fd87b72bb8a8171c76099ca16fed2a1608d4131500"
+    },
+    {
+      "name": "Halo_SH02_0167-0168.zip",
+      "bytes": 12054387,
+      "sha256": "c7f8cc914a136b2b76a4b372fb0905f6afe4bf74d96211459da89442060d5804"
+    },
+    {
+      "name": "Halo_SH02_0169-0170.zip",
+      "bytes": 12055050,
+      "sha256": "35a0c3b59137556abd2896749a83a20458fe567a4c713abd3a8b7de20a22a788"
+    },
+    {
+      "name": "Halo_SH02_0171-0172.zip",
+      "bytes": 12101349,
+      "sha256": "e8a3b2828905d10b1d50d08b56260c4769401ff6877c60085e3e1e2643af66a5"
+    },
+    {
+      "name": "Halo_SH02_0173-0174.zip",
+      "bytes": 12164927,
+      "sha256": "f748267f820bf70b7864da31c7408577d2382aca370033ce4b12d68e1e83c3b4"
+    },
+    {
+      "name": "Halo_SH02_0175-0176.zip",
+      "bytes": 12212980,
+      "sha256": "c1547036c2e3ca5e7c6352b2fc875f4a059778207e2e3f5eb2efcc6c5b9bfd82"
+    },
+    {
+      "name": "Halo_SH02_0177-0178.zip",
+      "bytes": 12220035,
+      "sha256": "561912fd17feadc9ceddb625b3455167f4c9ed67a14271732b2f0bd129a37e5b"
+    },
+    {
+      "name": "Halo_SH02_0179-0180.zip",
+      "bytes": 12236415,
+      "sha256": "58bfcd71345adbd7303d1a33936e39da0a969b9840df196080501a5650fe03e0"
+    },
+    {
+      "name": "Halo_SH02_0181-0182.zip",
+      "bytes": 12230119,
+      "sha256": "397968add6eaca724755b6a4e0ed63c6e75300fc0c1b9bcb094af04c81d4d38e"
+    },
+    {
+      "name": "Halo_SH02_0183-0184.zip",
+      "bytes": 12276051,
+      "sha256": "006bcea583e41c7978be1302daf0412c95e42d74176d66eb88fe2b00e3fcbf18"
+    },
+    {
+      "name": "Halo_SH02_0185-0186.zip",
+      "bytes": 12314841,
+      "sha256": "4d1583fed94fec2d64fa4107c118e18df1a6c2d8e9bb11119074f220774d82e5"
+    },
+    {
+      "name": "Halo_SH02_0187-0188.zip",
+      "bytes": 12292360,
+      "sha256": "9b3e8a8f9e539d22398844fc7d84c7e948c8dfcd23e4d06d05654dcebec99b78"
+    },
+    {
+      "name": "Halo_SH02_0189-0190.zip",
+      "bytes": 12284133,
+      "sha256": "8977d4df07fe285811db5d88b52e95084e6adfa7542ce2f2aab4a3806cfe75b8"
+    },
+    {
+      "name": "Halo_SH02_0191-0192.zip",
+      "bytes": 12344640,
+      "sha256": "0bdc1cd1a2eb95f2e8dbfdc49097bc9c5ee6b70ae6f7a787911a58c0a02cfdce"
+    },
+    {
+      "name": "Halo_SH02_0193-0194.zip",
+      "bytes": 12373536,
+      "sha256": "c300580d51adf4e1b63fb34720d9507c3560ea6a477226ed2fb41d454c4e1b28"
+    },
+    {
+      "name": "Halo_SH02_0195-0196.zip",
+      "bytes": 12368450,
+      "sha256": "c825e5a8f90aa89fc540875ce738ce0fb92b09083fcaf2d76253bc4e7c8a28fb"
+    },
+    {
+      "name": "Halo_SH02_0197-0198.zip",
+      "bytes": 12331657,
+      "sha256": "79ccd040991337b212f3962d02a3c7468c0bc117a48ec1412ab12c92549af532"
+    },
+    {
+      "name": "Halo_SH02_0199-0200.zip",
+      "bytes": 12303840,
+      "sha256": "8e84041d5beba432b227f995e93607365610b3e6728b8d551a9d112a6a797e53"
+    },
+    {
+      "name": "Halo_SH02_0201-0202.zip",
+      "bytes": 12305913,
+      "sha256": "da9860aeb3b02b57989aae74997ff86fbe56c04e1223f63ac267b9a853a6d3c8"
+    },
+    {
+      "name": "Halo_SH02_0203-0204.zip",
+      "bytes": 12368472,
+      "sha256": "ceeb9bacd75329a86360a4dd5ef1adf9d8806dff537b5816f559b1c113f2011f"
+    },
+    {
+      "name": "Halo_SH02_0205-0206.zip",
+      "bytes": 12481565,
+      "sha256": "baeed3355841ec10df8cb1e778fa1dc0890afe3d2f8c159c9bb25b151ba9da1a"
+    },
+    {
+      "name": "Halo_SH02_0207-0208.zip",
+      "bytes": 12316664,
+      "sha256": "e7167685a89f839948ea134ffa353370073dd459374e67ec8ee4f6de0f8d3c29"
+    },
+    {
+      "name": "Halo_SH02_0209-0210.zip",
+      "bytes": 12395428,
+      "sha256": "919e7609f76f7273a5b702a2e4211f40352d28418ba31ccba49b1f1de44e0b59"
+    },
+    {
+      "name": "Halo_SH02_0211-0212.zip",
+      "bytes": 12378180,
+      "sha256": "23e256c040499236e575cff376c0f4a9528e9dc4802f7f4b085f3ea7059264f7"
+    },
+    {
+      "name": "Halo_SH02_0213-0214.zip",
+      "bytes": 12356925,
+      "sha256": "bdd42ff9bd3e14dd67abb56da75c4610c40448a49f91e256fe21d128f9b1eb94"
+    },
+    {
+      "name": "Halo_SH02_0215-0216.zip",
+      "bytes": 12293231,
+      "sha256": "8cf205dcc959b795842163404dea27b7043fcf14abd97fc4297c5dd559499805"
+    },
+    {
+      "name": "Halo_SH02_0217-0218.zip",
+      "bytes": 12249645,
+      "sha256": "1778a7642dde7c1102a3601aae9525e80c6e0abe9afe4efa201a9246d0c44ac0"
+    },
+    {
+      "name": "Halo_SH02_0219-0220.zip",
+      "bytes": 12224114,
+      "sha256": "0213e009cef1da927ad8e0f25e0c3c5d19585e1ed43b6fda0eb68ed02c3a02a8"
+    },
+    {
+      "name": "Halo_SH02_0221-0222.zip",
+      "bytes": 12242450,
+      "sha256": "5eee2482dcaf446f7a8160e9a9e2513199245ddee54de8ec055f8347a08d7ab3"
+    },
+    {
+      "name": "Halo_SH02_0223-0224.zip",
+      "bytes": 12306814,
+      "sha256": "174e3e9d52f611f54bbf524fc9af519ab61b87539700701b045c5d28b16125bf"
+    },
+    {
+      "name": "Halo_SH02_0225-0226.zip",
+      "bytes": 12279550,
+      "sha256": "a344ff253f38500c202475676bed26ac9b482b65c5b7d59c0c8c30a57879706d"
+    },
+    {
+      "name": "Halo_SH02_0227-0228.zip",
+      "bytes": 12282927,
+      "sha256": "e5eca11ec1b773b493b110691c0cfb29c564f844f3411953451fdde2a489328f"
+    },
+    {
+      "name": "Halo_SH02_0229-0230.zip",
+      "bytes": 12327484,
+      "sha256": "19b769bf9ec9e010661915604c763d6b7f2b390fad872e03e414db2fb19871be"
+    },
+    {
+      "name": "Halo_SH02_0231-0232.zip",
+      "bytes": 12365169,
+      "sha256": "996a4bd5942bfa4d20fda6dc367d5fa920a80d6327dad0ffa19085a17c9cd68c"
+    },
+    {
+      "name": "Halo_SH02_0233-0234.zip",
+      "bytes": 12376297,
+      "sha256": "9e6ee292aede5a9c9c79447af3c29bc650f038084a60fd9f6a867aeec0fc4381"
+    },
+    {
+      "name": "Halo_SH02_0235-0236.zip",
+      "bytes": 12354843,
+      "sha256": "02173ad5a3680cc268b0592d2704c21ddd17fe69933592d9b34ddf5529ca0713"
+    },
+    {
+      "name": "Halo_SH02_0237-0238.zip",
+      "bytes": 12340494,
+      "sha256": "dc379eb0d91a5f5836509513049baca904367f2e3489653ed56dff335a8eecd1"
+    },
+    {
+      "name": "Halo_SH02_0239-0240.zip",
+      "bytes": 12411521,
+      "sha256": "9c98a7a830d55092507fc2f59d5a65a18cca7c0dbb0e5ad5d9c0472f8576dc64"
+    },
+    {
+      "name": "Halo_SH03_0001-0002.zip",
+      "bytes": 11536679,
+      "sha256": "f11752334ea4bdd6ea918e14cc2bee60098707c15b414ca8f610e4f1443ffc76"
+    },
+    {
+      "name": "Halo_SH03_0003-0004.zip",
+      "bytes": 11543949,
+      "sha256": "1eb09dea1b26093f987dbf14a3dc88a71034fc47a022f7a9ed652476352090a3"
+    },
+    {
+      "name": "Halo_SH03_0005-0006.zip",
+      "bytes": 11545445,
+      "sha256": "b260155923ef4957adbf2714c6778af98067897cfd8d36b6fbdb8361316bf29d"
+    },
+    {
+      "name": "Halo_SH03_0007-0008.zip",
+      "bytes": 11545297,
+      "sha256": "c41d7c1fc8aa79d571bd016a7f18232421b2425324b01663ec9f1b515292b6e0"
+    },
+    {
+      "name": "Halo_SH03_0009-0010.zip",
+      "bytes": 11564131,
+      "sha256": "bbf2f3866e3484ebf391aa0d78d5a859fac1276458ed1bcfb24ebd89ae727ea2"
+    },
+    {
+      "name": "Halo_SH03_0011-0012.zip",
+      "bytes": 11623929,
+      "sha256": "c549426faed99bc47f715586c1841788bfbec7e2a7b7b5c8bf4f07df5b529925"
+    },
+    {
+      "name": "Halo_SH03_0013-0014.zip",
+      "bytes": 11664012,
+      "sha256": "f9d64090897539a0c19f9ca30fadce63db45641906e7ea043a8ab34e1f661f81"
+    },
+    {
+      "name": "Halo_SH03_0015-0016.zip",
+      "bytes": 11703117,
+      "sha256": "de97ba0ae610e1b1ddc4855a120fde7933b9fe49d3917772f44aa1bdbc11625e"
+    },
+    {
+      "name": "Halo_SH03_0017-0018.zip",
+      "bytes": 11723811,
+      "sha256": "af890ff487b7f8e384be43e740663fdbe6074ea6466160a05012ecb7e1431873"
+    },
+    {
+      "name": "Halo_SH03_0019-0020.zip",
+      "bytes": 11741739,
+      "sha256": "4bfc6a5971737d15ece1a9645e1b4eb19da152193adf1391f0369f4810d73146"
+    },
+    {
+      "name": "Halo_SH03_0021-0022.zip",
+      "bytes": 11756879,
+      "sha256": "1c9da4bbe00c90f0702c48dad5116ffe438c2631652e890be3272a3f80dccb48"
+    },
+    {
+      "name": "Halo_SH03_0023-0024.zip",
+      "bytes": 11808367,
+      "sha256": "b4f0030528f40299d06d01a4dd330554ac63e2e05d566d4f748b65c172548d10"
+    },
+    {
+      "name": "Halo_SH03_0025-0026.zip",
+      "bytes": 11806235,
+      "sha256": "bc022e0de8c7b96beada476541572e275a653767ba29e59374e5826f3f9ac1e9"
+    },
+    {
+      "name": "Halo_SH03_0027-0028.zip",
+      "bytes": 11880650,
+      "sha256": "a14e879428ebcbff96e5cb08cf67990efecc764ce0af23336377e5a19a834d21"
+    },
+    {
+      "name": "Halo_SH03_0029-0030.zip",
+      "bytes": 11889003,
+      "sha256": "0834d3f74f81fef491b880880f1be317188933af72529c93186ff5874c8cd01c"
+    },
+    {
+      "name": "Halo_SH03_0031-0032.zip",
+      "bytes": 11864724,
+      "sha256": "fc826e79986f14d88fedc52caaf7333823da1f17eb2c49d95c430785a2f94720"
+    },
+    {
+      "name": "Halo_SH03_0033-0034.zip",
+      "bytes": 11919885,
+      "sha256": "5f72f4491f304764830866030279eda0df1d6b1fb4992e09f239e924fc96b966"
+    },
+    {
+      "name": "Halo_SH03_0035-0036.zip",
+      "bytes": 11941301,
+      "sha256": "7458565241ebb18b40ddbe10635e5df13ec43845531c5359f5958640fe2df004"
+    },
+    {
+      "name": "Halo_SH03_0037-0038.zip",
+      "bytes": 11944642,
+      "sha256": "ce22ed7885de69f56f6576d64c4401f0329ab72ac5e452959615b9d4fc4db5b5"
+    },
+    {
+      "name": "Halo_SH03_0039-0040.zip",
+      "bytes": 11933312,
+      "sha256": "a9ec0f4cbfed43167914bac10e29c082e3c3dd9048e21a152ea209392c1ef901"
+    },
+    {
+      "name": "Halo_SH03_0041-0042.zip",
+      "bytes": 11921867,
+      "sha256": "5fd89bf404a3c19587c75cdca399d65f3f05a9ad35401be826bbac4f75044cac"
+    },
+    {
+      "name": "Halo_SH03_0043-0044.zip",
+      "bytes": 11878365,
+      "sha256": "25923e3d43f2ead1caf16dcf3d5ece839fe8f55dd89a7a43e42d68d54fce840e"
+    },
+    {
+      "name": "Halo_SH03_0045-0046.zip",
+      "bytes": 11852150,
+      "sha256": "95fc5a445a3954a6ef7ff67c21c1ad6c237ea35b6338a52a7472dee712a84727"
+    },
+    {
+      "name": "Halo_SH03_0047-0048.zip",
+      "bytes": 11856810,
+      "sha256": "e546d90f104ac35cb3dc7a4f46e9a93a4153a249979c590477f6965190506c6a"
+    },
+    {
+      "name": "Halo_SH03_0049-0050.zip",
+      "bytes": 11867478,
+      "sha256": "7715fbcf98b2924fc4780d616a3b8c7370d8ea6bbe1aba99016a2df100a3e971"
+    },
+    {
+      "name": "Halo_SH03_0051-0052.zip",
+      "bytes": 11852214,
+      "sha256": "7364a9452a7363cf0627bef105b399b1466dbe608e8b8fbb31366f1e7cd2860c"
+    },
+    {
+      "name": "Halo_SH03_0053-0054.zip",
+      "bytes": 11869369,
+      "sha256": "f2b7360f375217707be98216cb56205e2503e624185b911d859821bdd72f57d5"
+    },
+    {
+      "name": "Halo_SH03_0055-0056.zip",
+      "bytes": 11881975,
+      "sha256": "a23a884d2b4294730975861c76fcae34f5aa5b7410f7f1fa616b5c445301158a"
+    },
+    {
+      "name": "Halo_SH03_0057-0058.zip",
+      "bytes": 11895712,
+      "sha256": "67f7b1e4ed64ae7c7b93e4513c1687786d8e25e1efb546f0de633d70758e0e69"
+    },
+    {
+      "name": "Halo_SH03_0059-0060.zip",
+      "bytes": 11940007,
+      "sha256": "4af6e8acc213707273f9efacdaa6a7898f557792a96a7880a93dd81e7acdb8de"
+    },
+    {
+      "name": "Halo_SH03_0061-0062.zip",
+      "bytes": 11963666,
+      "sha256": "fd4b5957e707afdf4b85a829434181b29f4bc558f2e2ab383bffdbaecc2198ec"
+    },
+    {
+      "name": "Halo_SH03_0063-0064.zip",
+      "bytes": 12022672,
+      "sha256": "9fd42acb625cd90eb6fe75480b38c7d447c2aa53d1c524a5d62dc3eaa87e1a8f"
+    },
+    {
+      "name": "Halo_SH03_0065-0066.zip",
+      "bytes": 12041364,
+      "sha256": "256087a6e088329e6c736e73be0fc10ee0bf8ce83519f5d84c5acc0034be615a"
+    },
+    {
+      "name": "Halo_SH03_0067-0068.zip",
+      "bytes": 12093148,
+      "sha256": "84f38a425407df620db76a667b4697970b2f55e6bccbea3ecea84c340aa260dd"
+    },
+    {
+      "name": "Halo_SH03_0069-0070.zip",
+      "bytes": 12121323,
+      "sha256": "fe8b4510f7cf6868833027f87e42c40218434c10369d99cb5d2de286daa9ef9d"
+    },
+    {
+      "name": "Halo_SH03_0071-0072.zip",
+      "bytes": 12198531,
+      "sha256": "51d233f666bff7a6264620c6107d111afe553869c50d4733d19879da38277933"
+    },
+    {
+      "name": "Halo_SH03_0073-0074.zip",
+      "bytes": 12181463,
+      "sha256": "6fa692a381373531701df8d771ad918f1aa9cd08caf030c205150ff8ad54f8cb"
+    },
+    {
+      "name": "Halo_SH03_0075-0076.zip",
+      "bytes": 12197902,
+      "sha256": "582c9a4ab24851b7a7cba3460e14bb8940ed33abf17b10807c2984e6abbf3c64"
+    },
+    {
+      "name": "Halo_SH03_0077-0078.zip",
+      "bytes": 12229418,
+      "sha256": "54c47e29292a4fa4c7f4cff26a0fd7af3f853427bf7cf789479266c944c57b62"
+    },
+    {
+      "name": "Halo_SH03_0079-0080.zip",
+      "bytes": 12290682,
+      "sha256": "316f36a485eabebf6c8ed32f157bd4464c716cd8bdba355c51e25e4aecdbc470"
+    },
+    {
+      "name": "Halo_SH03_0081-0082.zip",
+      "bytes": 12329409,
+      "sha256": "e29895751c319b76abfb5615b75db852d4d19590260d2df5e37573db92d744f7"
+    },
+    {
+      "name": "Halo_SH03_0083-0084.zip",
+      "bytes": 12362153,
+      "sha256": "48c9e7f6db69b24443c764703a1210451095c89878a978ea452cafd51281d53f"
+    },
+    {
+      "name": "Halo_SH03_0085-0086.zip",
+      "bytes": 12373476,
+      "sha256": "d11fb0f072239ec97e2953f2d4ba86f20be26bc3698b678d5993e6a482793049"
+    },
+    {
+      "name": "Halo_SH03_0087-0088.zip",
+      "bytes": 12451111,
+      "sha256": "01e7aefaf43726e90aeaa5ab86a3d49e038dcde74913d4ecd261b79444bd225d"
+    },
+    {
+      "name": "Halo_SH03_0089-0090.zip",
+      "bytes": 12467997,
+      "sha256": "15633000dff12fd367484c0b67fd9efbbc94c4f222597a5dd57e39b20ac70647"
+    },
+    {
+      "name": "Halo_SH03_0091-0092.zip",
+      "bytes": 12486161,
+      "sha256": "a6a5235a58053a30af8b9344acbc6ab1f904308903486481262b059c66015f72"
+    },
+    {
+      "name": "Halo_SH03_0093-0094.zip",
+      "bytes": 12518606,
+      "sha256": "473ca1e0091a002dd6068c46603c33b41bc8bc1a6ec9e8d5b0bc4146d6fb9c36"
+    },
+    {
+      "name": "Halo_SH03_0095-0096.zip",
+      "bytes": 12526266,
+      "sha256": "c9f6c393828d02213081e3e7bf8edaeb5968e0a323fe17fd9de9ce1d092aa2c6"
+    },
+    {
+      "name": "Halo_SH03_0097-0098.zip",
+      "bytes": 12565121,
+      "sha256": "32d20c2463858363298ffcce0d68bfc2887f0edcd8809a4d426251a14049c477"
+    },
+    {
+      "name": "Halo_SH03_0099-0100.zip",
+      "bytes": 12575106,
+      "sha256": "25e37eb69ac42c5d730c1e36d182e3671b4466abc8e6fc544035bdc0ba820faf"
+    },
+    {
+      "name": "Halo_SH03_0101-0102.zip",
+      "bytes": 12562013,
+      "sha256": "2b6036b89b6526ce0bfc02f96c9f24bd172744c11b6cb6a7c8d629211ac56d3b"
+    },
+    {
+      "name": "Halo_SH03_0103-0104.zip",
+      "bytes": 12564872,
+      "sha256": "414700bde546c23a651c9477230345b3fc51a56cf024ba56f37c61546c7d3e3a"
+    },
+    {
+      "name": "Halo_SH03_0105-0106.zip",
+      "bytes": 12618361,
+      "sha256": "09cc41d73c430ba16eb1999c65e7afbc8fad2816a214485628ce139836ea0b2e"
+    },
+    {
+      "name": "Halo_SH03_0107-0108.zip",
+      "bytes": 12643568,
+      "sha256": "173cbc484286d1c0e30fffc0edcafb947017bf9a5b22143f2967d990518c1e54"
+    },
+    {
+      "name": "Halo_SH03_0109-0110.zip",
+      "bytes": 12698517,
+      "sha256": "a8fa52c4c8cccf1d335fe7350c2588c4268a949d8fb0a1ab34281aa3eb835539"
+    },
+    {
+      "name": "Halo_SH03_0111-0112.zip",
+      "bytes": 12717071,
+      "sha256": "e13db5b198611bef958afb2d09c8f54ce8acc19f9973ae7c8ace40bf8c5e4600"
+    },
+    {
+      "name": "Halo_SH03_0113-0114.zip",
+      "bytes": 12691966,
+      "sha256": "488595be9f195bf17a49d062fd2f43bdfd30b501126380e47bf40ca2d7757c9a"
+    },
+    {
+      "name": "Halo_SH03_0115-0116.zip",
+      "bytes": 12690146,
+      "sha256": "c71fdd0e96236f0dc8e0936883f21c4c875ba39c9fc98456e81cbe9358d84ed1"
+    },
+    {
+      "name": "Halo_SH03_0117-0118.zip",
+      "bytes": 12740015,
+      "sha256": "7cb3be9f7739b7035d0b9f4b7dbd2f9032ed503fc01dabc08b9aa0c299e3313e"
+    },
+    {
+      "name": "Halo_SH03_0119-0120.zip",
+      "bytes": 12778420,
+      "sha256": "ddb19ed7a1008b9c202e3ccfbc7cf313d771e2f33c8cbb45cbfd3328498722b1"
+    },
+    {
+      "name": "Halo_SH03_0121-0122.zip",
+      "bytes": 12770700,
+      "sha256": "9d3dcdbc8f3a8497e56c6aa7c01fc32511435f648d4f14be4e3aa970f754cda3"
+    },
+    {
+      "name": "Halo_SH03_0123-0124.zip",
+      "bytes": 12778794,
+      "sha256": "f6c80eb218f31e0e9a35603ef26d3de22f573da4dff0e6dd9ac9202d006d5fde"
+    },
+    {
+      "name": "Halo_SH03_0125-0126.zip",
+      "bytes": 12696537,
+      "sha256": "2cbe1691a978df2692ddbd24bb13fbf6be77fd51ac3fa108a49ca0414f652b7c"
+    },
+    {
+      "name": "Halo_SH03_0127-0128.zip",
+      "bytes": 12751240,
+      "sha256": "1e468596f78d3c77a66cadbcc1c457e46359d32f6b0f415ef3967b6633202375"
+    },
+    {
+      "name": "Halo_SH03_0129-0130.zip",
+      "bytes": 12766066,
+      "sha256": "925acb15bdc2f7819e2f6c4edb3620095e6095a649173c4682191b246d2cfb6e"
+    },
+    {
+      "name": "Halo_SH03_0131-0132.zip",
+      "bytes": 12735365,
+      "sha256": "dd620105a8820d82ddfd9986378ec64a16bdd6ec06a4c1c15898907ca6ea63b9"
+    },
+    {
+      "name": "Halo_SH03_0133-0134.zip",
+      "bytes": 12769420,
+      "sha256": "258b441cb0fd5e69d8150cb8a03aebb55f6a4f7eeca6e143a6a8a4c43dd877fb"
+    },
+    {
+      "name": "Halo_SH03_0135-0136.zip",
+      "bytes": 12821181,
+      "sha256": "bf640c0d8c38a3837a9b36fba6ba7b182ec7a2844d4c841ee1e17a7319b01cf9"
+    },
+    {
+      "name": "Halo_SH03_0137-0138.zip",
+      "bytes": 12793348,
+      "sha256": "5f52f7fcf8be67929668fd39094e95b79045e3efdd6274fd01d225f034e18de2"
+    },
+    {
+      "name": "Halo_SH03_0139-0140.zip",
+      "bytes": 12726135,
+      "sha256": "72fbe4a5597dbc30ae6467b6807dcb2ca13be8e6b8f0f2c352ab6ed7c747496f"
+    },
+    {
+      "name": "Halo_SH03_0141-0142.zip",
+      "bytes": 12646124,
+      "sha256": "beadf87081a31d0d05a0db3c87dba96a97ad4e3e17caae35925323928feeda43"
+    },
+    {
+      "name": "Halo_SH03_0143-0144.zip",
+      "bytes": 12539412,
+      "sha256": "fb6b9750ca42d3675bb0e66f7aa8a62d82e7907c8866103c19ad91655df9e6c0"
+    },
+    {
+      "name": "Halo_SH03_0145-0146.zip",
+      "bytes": 12507175,
+      "sha256": "c063f244d794348fe139e7f71817ae8920a968b2dd18407d4df7e952b35b6dd2"
+    },
+    {
+      "name": "Halo_SH03_0147-0148.zip",
+      "bytes": 12498424,
+      "sha256": "3404e5b445aef7c08a6e5e9f594d53db70bc9048ef5c23f5e022bc07b6b3a014"
+    },
+    {
+      "name": "Halo_SH03_0149-0150.zip",
+      "bytes": 12466487,
+      "sha256": "fa760f0772c57b0eb3acf389aa0e3f72a5c7b0577ec747732747da7da46c6ae7"
+    },
+    {
+      "name": "Halo_SH03_0151-0152.zip",
+      "bytes": 12471025,
+      "sha256": "2f0a39bc1ba17b1985cb46db4bb7121bb30dcbc6c48b1d08dbc50c7b89599980"
+    },
+    {
+      "name": "Halo_SH03_0153-0154.zip",
+      "bytes": 12474373,
+      "sha256": "311f29201601318f63b87f49f49efbcb61bc9a684ad6fda4c3c9d00b1add543a"
+    },
+    {
+      "name": "Halo_SH03_0155-0156.zip",
+      "bytes": 12476956,
+      "sha256": "946cbb13d9892ecff2fce19a6fddb8f94c54928dcd93f1a69d2f582082647c2f"
+    },
+    {
+      "name": "Halo_SH03_0157-0158.zip",
+      "bytes": 12461791,
+      "sha256": "8c2793b271115a27d3338715af8be50ace9178f95e653b74abf0bd1d8ddc9053"
+    },
+    {
+      "name": "Halo_SH03_0159-0160.zip",
+      "bytes": 12491904,
+      "sha256": "4d4fae8345dd0e1ded72b53f8184ba8f1cde857c9169fb39b713f0e2c2cfc973"
+    },
+    {
+      "name": "Halo_SH03_0161-0162.zip",
+      "bytes": 12490461,
+      "sha256": "04bd1d4cad9077cbb92d623cc8c38df5b54db3419e5861a8e2e97d2cdecdab7e"
+    },
+    {
+      "name": "Halo_SH03_0163-0164.zip",
+      "bytes": 12493625,
+      "sha256": "e2111d653af44c3eaebeaf2ae74fbb1a6c0554cf723e8e8f0c24c0fe466c7cc0"
+    },
+    {
+      "name": "Halo_SH03_0165-0166.zip",
+      "bytes": 12494361,
+      "sha256": "7bf2cd94998876c62bc0e77d548ef6f7b027404ddfc5fa7a22fd377ce0899350"
+    },
+    {
+      "name": "Halo_SH03_0167-0168.zip",
+      "bytes": 12467868,
+      "sha256": "7b0e6a2ccd4240b3d79fa553ded64f82d39a31fa14dd3695d0fc74d2d45b50de"
+    },
+    {
+      "name": "Halo_SH03_0169-0170.zip",
+      "bytes": 12489833,
+      "sha256": "fcb2d7cbc0574ec801afa2369050abd8741b42a811d3c0c550828ed8807662ab"
+    },
+    {
+      "name": "Halo_SH03_0171-0172.zip",
+      "bytes": 12512468,
+      "sha256": "c2954990a16ad5916e8e49cd7119e59375c9c5c8c4a253be7c793a13fbf83e70"
+    },
+    {
+      "name": "Halo_SH03_0173-0174.zip",
+      "bytes": 12486030,
+      "sha256": "3c681cbee58b8773f89ce2b542b3c1a1e9d48122f035638b3216308d6e659ad2"
+    },
+    {
+      "name": "Halo_SH03_0175-0176.zip",
+      "bytes": 12462618,
+      "sha256": "7cad7593e14b1a3ec806d8efafee937d4a0fb5ef58910b9e3bb19125467090ef"
+    },
+    {
+      "name": "Halo_SH03_0177-0178.zip",
+      "bytes": 12429780,
+      "sha256": "c82141afe40aafd7e1311aaac71edf82f526951eb904fee475792b52cfd7854c"
+    },
+    {
+      "name": "Halo_SH03_0179-0180.zip",
+      "bytes": 12467387,
+      "sha256": "3154884686aee5276c1820c3255c36960b7b0b72c87eced75d9757de3ac64dea"
+    },
+    {
+      "name": "Halo_SH03_0181-0182.zip",
+      "bytes": 12470511,
+      "sha256": "8a1fe7d36053976caca1fadae1d70760ca754a90f60db9d6710ccaf769f0c277"
+    },
+    {
+      "name": "Halo_SH03_0183-0184.zip",
+      "bytes": 12461809,
+      "sha256": "68161176f47ec811d405056aabace8f5726b81decb7433c63affce29cc24f45c"
+    },
+    {
+      "name": "Halo_SH03_0185-0186.zip",
+      "bytes": 12479063,
+      "sha256": "11af6e688688b2501767e2d2a11956f1193509982c24f403e175c55acc7c836e"
+    },
+    {
+      "name": "Halo_SH03_0187-0188.zip",
+      "bytes": 12463435,
+      "sha256": "b87cd7e65c3f2fcc73a797904d2a1f63935fe9959205af1dacce7bdc7561f7a0"
+    },
+    {
+      "name": "Halo_SH03_0189-0190.zip",
+      "bytes": 12403962,
+      "sha256": "d078d1d3f3d97a54afbf7393b11e2547b5487ceca7319e3aedfc194d21752b15"
+    },
+    {
+      "name": "Halo_SH03_0191-0192.zip",
+      "bytes": 12445049,
+      "sha256": "4e81cf774ddb1d51b9e36fb9efe939f4f57a18829aba61e112c0b9e2ec39cd50"
+    },
+    {
+      "name": "Halo_SH03_0193-0194.zip",
+      "bytes": 12492969,
+      "sha256": "376c6398f24dd90acbc048d0f2f836bc76ff60b939624db8c1181d18a72dc13e"
+    },
+    {
+      "name": "Halo_SH03_0195-0196.zip",
+      "bytes": 12539711,
+      "sha256": "66d7d0511dc9dcae12a0e76dbf7a2abbad6babebde9a3d906223876b5712be12"
+    },
+    {
+      "name": "Halo_SH03_0197-0198.zip",
+      "bytes": 12538898,
+      "sha256": "8ec3ad400c5399111f19132b3ab2e70bf663d549a147534387bc605fae68c79c"
+    },
+    {
+      "name": "Halo_SH03_0199-0200.zip",
+      "bytes": 12519084,
+      "sha256": "9b02987d7b07cb1a3f3e54c991813a42349c18adfff6b21240de27ef64040569"
+    },
+    {
+      "name": "Halo_SH03_0201-0202.zip",
+      "bytes": 12498951,
+      "sha256": "2fe472b05ba2c531ffcaff1e6f7612dd3815e0632df5a3f2f598df032fb35c23"
+    },
+    {
+      "name": "Halo_SH03_0203-0204.zip",
+      "bytes": 12491441,
+      "sha256": "f0511d4a62b4e0f6eb01b6e4985823a6ffed142917ee3e38fc6d59eb958ffa73"
+    },
+    {
+      "name": "Halo_SH03_0205-0206.zip",
+      "bytes": 12454672,
+      "sha256": "88d17d3fe5ca7331fc0605f8ec65120db1141b1dff3d41e8858a58ec412d2f44"
+    },
+    {
+      "name": "Halo_SH03_0207-0208.zip",
+      "bytes": 12419449,
+      "sha256": "3c16c9742dfc6fe57517e8cf0f8c668db21d6f948490e4e1bf31b2175683cbf2"
+    },
+    {
+      "name": "Halo_SH03_0209-0210.zip",
+      "bytes": 12433188,
+      "sha256": "983cf95caf0b1eaa4854e1107fb5624cfaf9c49b4fef3ec089206e66cd99f6bd"
+    },
+    {
+      "name": "Halo_SH03_0211-0212.zip",
+      "bytes": 12415900,
+      "sha256": "ae12df779ad96ad99612971268017f62ab8ba40227cca26c2d7f34350ca27e64"
+    },
+    {
+      "name": "Halo_SH03_0213-0214.zip",
+      "bytes": 12394252,
+      "sha256": "901fffa7c701ceddd07c2819ed49a062f096e25886c6f4ee80a08dd8f7bd5868"
+    },
+    {
+      "name": "Halo_SH03_0215-0216.zip",
+      "bytes": 12467648,
+      "sha256": "9a7d9bf26cc2a9826d2ff368ccdfb5760359adafb7e00171f4ffa4729ef5076a"
+    },
+    {
+      "name": "Halo_SH03_0217-0218.zip",
+      "bytes": 12422501,
+      "sha256": "e6bd68f22d4adf43cd113a2c53f3f3b1da1896fdc5f2e0f010409b42c2c6bc5a"
+    },
+    {
+      "name": "Halo_SH03_0219-0220.zip",
+      "bytes": 12385357,
+      "sha256": "2cdc22f12bad507e624278c969916d1845b43524aa064c65664e7c82d7133adc"
+    },
+    {
+      "name": "Halo_SH03_0221-0222.zip",
+      "bytes": 12384798,
+      "sha256": "6eecdccb1fae11e4781b0630fc26d6b2f3e465dadc164d234f32c9488bf8bc09"
+    },
+    {
+      "name": "Halo_SH03_0223-0224.zip",
+      "bytes": 12428109,
+      "sha256": "66df91ff183f36cadd5d6579bd80483b83c5e0ce86bd311a93e759a90f121fe4"
+    },
+    {
+      "name": "Halo_SH03_0225-0226.zip",
+      "bytes": 12453238,
+      "sha256": "fb33dfded7cadf772488a50e051c92f8b2cb5e799819a359b5ec847c72521ea8"
+    },
+    {
+      "name": "Halo_SH03_0227-0228.zip",
+      "bytes": 12412019,
+      "sha256": "96b6a7e73aa06ee0afc08388df3ca9c83d33a17eb90ba60737d8e21398a22e28"
+    },
+    {
+      "name": "Halo_SH03_0229-0230.zip",
+      "bytes": 12374992,
+      "sha256": "fd3a913d26aeb859c6ff38c65d65bfbefc5d666d9ee1a021003730a7d3df688e"
+    },
+    {
+      "name": "Halo_SH03_0231-0232.zip",
+      "bytes": 12386009,
+      "sha256": "e7cf5fce4a43749c9fef98aa9e5685e6f60b8f369430fb7719e126b1651246eb"
+    },
+    {
+      "name": "Halo_SH03_0233-0234.zip",
+      "bytes": 12359901,
+      "sha256": "46231bf3770527bbdcf5cb769bea41fab74bb3dd977a786bb4519b1046de950f"
+    },
+    {
+      "name": "Halo_SH03_0235-0236.zip",
+      "bytes": 12356274,
+      "sha256": "64f81b51d2dae3fad70cd860781afacda088ef04ec9065810fb544bfeb03d3a3"
+    },
+    {
+      "name": "Halo_SH03_0237-0238.zip",
+      "bytes": 12357414,
+      "sha256": "e39d1d9cbccba7824b7347fbaca934ba56508b645351e28814be12b78f5187f2"
+    },
+    {
+      "name": "Halo_SH03_0239-0240.zip",
+      "bytes": 12361932,
+      "sha256": "7c4c4dfdcc18b34558fdac29ef6abe53484513deebf6e0cc717412f69d625b77"
+    }
+  ]
+}
